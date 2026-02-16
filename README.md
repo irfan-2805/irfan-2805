@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a Computer Science Student with a strong foundation in software development and data analytics. Skilled in Java, Python, C/C++, React, MySQL, with hands-on experience building full-stack and IoT-based projects.
+I'm a Computer Science student with a strong foundation in Software Development and Data Analytics. Skilled in Java, Python, C/C++, React, MySQL, with hands-on experience building full-stack and IoT-based projects.
 
 
 ## 🌐 Socials:
